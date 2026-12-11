@@ -5,7 +5,7 @@
   "execution_timing": "T+1 open",
   "discipline_schema_version": "1.0",
   "start": "2023-08-24",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "initial_capital_per_robot": 1000000,
   "max_positions": 5,
   "precision_search": {
@@ -35,13 +35,13 @@
         "execution_rule": "只使用 T 日收盤前已知資料產生訊號，下一個可交易日開盤成交；最多同時持有 5 檔。"
       },
       "discipline_audit": "Every published trade must have a signal reason and must pass the robot discipline checks.",
-      "final_equity": 1555885.0,
-      "total_return": 55.59,
-      "win_rate": 37.3,
+      "final_equity": 1559838.0,
+      "total_return": 55.98,
+      "win_rate": 37.55,
       "target_win_rate": null,
       "target_pass": null,
-      "trades": 504,
-      "cagr": 14.36,
+      "trades": 506,
+      "cagr": 14.44,
       "max_drawdown": -49.37,
       "sharpe": 0.57,
       "profit_factor": 1.14,
@@ -52,7 +52,7 @@
           "entry": "2026-12-01",
           "entry_price": 252.5,
           "qty": 1360,
-          "last_close": 263.0,
+          "last_close": 259.5,
           "entry_reason": "突破排名入選 #1：距前60日高點 -7.29%、量比 2.29、20日動能 -7.29%，分數 0.0524。",
           "entry_checks": [
             {
@@ -93,7 +93,7 @@
           "entry": "2026-12-04",
           "entry_price": 4335.0,
           "qty": 74,
-          "last_close": 4050.0,
+          "last_close": 4160.0,
           "entry_reason": "突破排名入選 #1：距前60日高點 -4.44%、量比 0.70、20日動能 +41.89%，分數 0.3914。",
           "entry_checks": [
             {
@@ -134,7 +134,7 @@
           "entry": "2026-12-08",
           "entry_price": 1695.0,
           "qty": 176,
-          "last_close": 1645.0,
+          "last_close": 1665.0,
           "entry_reason": "突破排名入選 #1：距前60日高點 -20.99%、量比 0.74、20日動能 +6.06%，分數 -0.4578。",
           "entry_checks": [
             {
@@ -170,13 +170,13 @@
           "discipline_pass": true
         },
         {
-          "symbol": "2317",
-          "signal_entry": "2026-12-08",
-          "entry": "2026-12-09",
-          "entry_price": 214.5,
-          "qty": 1407,
-          "last_close": 215.5,
-          "entry_reason": "突破排名入選 #1：距前60日高點 -15.23%、量比 0.69、20日動能 -10.14%，分數 -0.4555。",
+          "symbol": "2345",
+          "signal_entry": "2026-12-09",
+          "entry": "2026-12-10",
+          "entry_price": 1700.0,
+          "qty": 180,
+          "last_close": 1685.0,
+          "entry_reason": "突破排名入選 #1：距前60日高點 -22.07%、量比 1.60、20日動能 +5.40%，分數 -0.3682。",
           "entry_checks": [
             {
               "rule": "訊號只使用 T 日收盤資料",
@@ -196,28 +196,28 @@
             }
           ],
           "entry_snapshot": {
-            "close": 217.0,
-            "ma10": 220.2,
-            "ma20": 222.32,
-            "ma60": 238.63,
-            "r5_pct": -4.19,
-            "r20_pct": -10.14,
-            "r60_pct": -13.89,
-            "vol20_pct": 4.33,
-            "volume_ratio": 0.69,
-            "prior_60d_high": 256.0,
-            "drawdown_60d_pct": -15.23
+            "close": 1660.0,
+            "ma10": 1591.24,
+            "ma20": 1498.58,
+            "ma60": 1707.94,
+            "r5_pct": 4.48,
+            "r20_pct": 5.4,
+            "r60_pct": -15.52,
+            "vol20_pct": 6.85,
+            "volume_ratio": 1.6,
+            "prior_60d_high": 2130.0,
+            "drawdown_60d_pct": -22.07
           },
           "discipline_pass": true
         },
         {
-          "symbol": "2330",
-          "signal_entry": "2026-12-08",
-          "entry": "2026-12-09",
-          "entry_price": 2110.0,
-          "qty": 143,
-          "last_close": 2120.0,
-          "entry_reason": "突破排名入選 #2：距前60日高點 -17.60%、量比 0.88、20日動能 -6.78%，分數 -0.4639。",
+          "symbol": "2615",
+          "signal_entry": "2026-12-09",
+          "entry": "2026-12-10",
+          "entry_price": 104.0,
+          "qty": 2944,
+          "last_close": 102.0,
+          "entry_reason": "突破排名入選 #2：距前60日高點 -17.60%、量比 0.48、20日動能 -7.21%，分數 -0.5280。",
           "entry_checks": [
             {
               "rule": "訊號只使用 T 日收盤資料",
@@ -237,16 +237,16 @@
             }
           ],
           "entry_snapshot": {
-            "close": 2130.0,
-            "ma10": 2219.0,
-            "ma20": 2209.75,
-            "ma60": 2350.75,
-            "r5_pct": -6.58,
-            "r20_pct": -6.78,
-            "r60_pct": -13.59,
-            "vol20_pct": 3.77,
-            "volume_ratio": 0.88,
-            "prior_60d_high": 2585.0,
+            "close": 103.0,
+            "ma10": 101.85,
+            "ma20": 102.61,
+            "ma60": 111.23,
+            "r5_pct": -1.9,
+            "r20_pct": -7.21,
+            "r60_pct": -6.79,
+            "vol20_pct": 3.47,
+            "volume_ratio": 0.48,
+            "prior_60d_high": 125.0,
             "drawdown_60d_pct": -17.6
           },
           "discipline_pass": true
@@ -37548,6 +37548,154 @@
             "drawdown_60d_pct": -18.0
           },
           "discipline_pass": true
+        },
+        {
+          "symbol": "2317",
+          "signal_entry": "2026-12-08",
+          "entry": "2026-12-09",
+          "signal_exit": "2026-12-09",
+          "exit": "2026-12-10",
+          "entry_price": 214.5,
+          "exit_price": 218.0,
+          "qty": 1407,
+          "pnl": 3137.17,
+          "return_pct": 1.04,
+          "days": 1,
+          "entry_reason": "突破排名入選 #1：距前60日高點 -15.23%、量比 0.69、20日動能 -10.14%，分數 -0.4555。",
+          "entry_checks": [
+            {
+              "rule": "訊號只使用 T 日收盤資料",
+              "passed": true
+            },
+            {
+              "rule": "策略條件/分數有效",
+              "passed": true
+            },
+            {
+              "rule": "排名 #1 在可用名額 2 內",
+              "passed": true
+            },
+            {
+              "rule": "成交延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "entry_snapshot": {
+            "close": 217.0,
+            "ma10": 220.2,
+            "ma20": 222.32,
+            "ma60": 238.63,
+            "r5_pct": -4.19,
+            "r20_pct": -10.14,
+            "r60_pct": -13.89,
+            "vol20_pct": 4.33,
+            "volume_ratio": 0.69,
+            "prior_60d_high": 256.0,
+            "drawdown_60d_pct": -15.23
+          },
+          "exit_reason": "趨勢失效：收盤 215.50 < MA20 221.00",
+          "exit_checks": [
+            {
+              "rule": "達到既定出場條件",
+              "passed": true
+            },
+            {
+              "rule": "出場訊號在 T 日收盤判定",
+              "passed": true
+            },
+            {
+              "rule": "實際賣出延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "exit_snapshot": {
+            "close": 215.5,
+            "ma10": 221.1,
+            "ma20": 221.0,
+            "ma60": 238.04,
+            "r5_pct": -3.79,
+            "r20_pct": -10.95,
+            "r60_pct": -14.14,
+            "vol20_pct": 4.33,
+            "volume_ratio": 0.48,
+            "prior_60d_high": 256.0,
+            "drawdown_60d_pct": -15.82
+          },
+          "discipline_pass": true
+        },
+        {
+          "symbol": "2330",
+          "signal_entry": "2026-12-08",
+          "entry": "2026-12-09",
+          "signal_exit": "2026-12-09",
+          "exit": "2026-12-10",
+          "entry_price": 2110.0,
+          "exit_price": 2160.0,
+          "qty": 143,
+          "pnl": 5353.24,
+          "return_pct": 1.77,
+          "days": 1,
+          "entry_reason": "突破排名入選 #2：距前60日高點 -17.60%、量比 0.88、20日動能 -6.78%，分數 -0.4639。",
+          "entry_checks": [
+            {
+              "rule": "訊號只使用 T 日收盤資料",
+              "passed": true
+            },
+            {
+              "rule": "策略條件/分數有效",
+              "passed": true
+            },
+            {
+              "rule": "排名 #2 在可用名額 2 內",
+              "passed": true
+            },
+            {
+              "rule": "成交延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "entry_snapshot": {
+            "close": 2130.0,
+            "ma10": 2219.0,
+            "ma20": 2209.75,
+            "ma60": 2350.75,
+            "r5_pct": -6.58,
+            "r20_pct": -6.78,
+            "r60_pct": -13.59,
+            "vol20_pct": 3.77,
+            "volume_ratio": 0.88,
+            "prior_60d_high": 2585.0,
+            "drawdown_60d_pct": -17.6
+          },
+          "exit_reason": "趨勢失效：收盤 2120.00 < MA20 2196.00",
+          "exit_checks": [
+            {
+              "rule": "達到既定出場條件",
+              "passed": true
+            },
+            {
+              "rule": "出場訊號在 T 日收盤判定",
+              "passed": true
+            },
+            {
+              "rule": "實際賣出延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "exit_snapshot": {
+            "close": 2120.0,
+            "ma10": 2216.0,
+            "ma20": 2196.0,
+            "ma60": 2345.25,
+            "r5_pct": -8.23,
+            "r20_pct": -11.48,
+            "r60_pct": -13.47,
+            "vol20_pct": 3.58,
+            "volume_ratio": 0.6,
+            "prior_60d_high": 2585.0,
+            "drawdown_60d_pct": -17.99
+          },
+          "discipline_pass": true
         }
       ],
       "equity_curve": [
@@ -38190,6 +38338,10 @@
         {
           "date": "2026-12-03",
           "equity": 1746362.0
+        },
+        {
+          "date": "2026-12-10",
+          "equity": 1559838.0
         }
       ]
     },
@@ -86965,6 +87117,10 @@
         {
           "date": "2026-12-03",
           "equity": 1373492.0
+        },
+        {
+          "date": "2026-12-10",
+          "equity": 1373492.0
         }
       ],
       "strategy_family": "Mean Reversion Uptrend",
@@ -87003,13 +87159,13 @@
         "execution_rule": "只使用 T 日收盤前已知資料產生訊號，下一個可交易日開盤成交；最多同時持有 5 檔。"
       },
       "discipline_audit": "Every published trade must have a signal reason and must pass the robot discipline checks.",
-      "final_equity": 1349615.0,
-      "total_return": 34.96,
-      "win_rate": 36.81,
+      "final_equity": 1354410.0,
+      "total_return": 35.44,
+      "win_rate": 36.86,
       "target_win_rate": null,
       "target_pass": null,
-      "trades": 527,
-      "cagr": 9.53,
+      "trades": 529,
+      "cagr": 9.64,
       "max_drawdown": -52.75,
       "sharpe": 0.44,
       "profit_factor": 1.11,
@@ -87020,7 +87176,7 @@
           "entry": "2026-12-01",
           "entry_price": 252.5,
           "qty": 1143,
-          "last_close": 263.0,
+          "last_close": 259.5,
           "entry_reason": "風險調整排名入選 #2：相對MA60 +2.36%、20日 -7.29%、波動 3.43%、60日回撤 -7.29%，分數 -0.1127。",
           "entry_checks": [
             {
@@ -87061,7 +87217,7 @@
           "entry": "2026-12-03",
           "entry_price": 1770.0,
           "qty": 159,
-          "last_close": 1645.0,
+          "last_close": 1665.0,
           "entry_reason": "風險調整排名入選 #1：相對MA60 -5.04%、20日 +3.51%、波動 6.82%、60日回撤 -20.09%，分數 -0.2262。",
           "entry_checks": [
             {
@@ -87102,7 +87258,7 @@
           "entry": "2026-12-04",
           "entry_price": 4335.0,
           "qty": 64,
-          "last_close": 4050.0,
+          "last_close": 4160.0,
           "entry_reason": "風險調整排名入選 #1：相對MA60 +13.64%、20日 +41.89%、波動 7.80%、60日回撤 -4.44%，分數 0.2763。",
           "entry_checks": [
             {
@@ -87138,13 +87294,13 @@
           "discipline_pass": true
         },
         {
-          "symbol": "2330",
-          "signal_entry": "2026-12-08",
-          "entry": "2026-12-09",
-          "entry_price": 2110.0,
-          "qty": 125,
-          "last_close": 2120.0,
-          "entry_reason": "風險調整排名入選 #1：相對MA60 -9.39%、20日 -6.78%、波動 3.77%、60日回撤 -17.60%，分數 -0.2784。",
+          "symbol": "2345",
+          "signal_entry": "2026-12-09",
+          "entry": "2026-12-10",
+          "entry_price": 1700.0,
+          "qty": 156,
+          "last_close": 1685.0,
+          "entry_reason": "風險調整排名入選 #1：相對MA60 -2.81%、20日 +5.40%、波動 6.85%、60日回撤 -22.07%，分數 -0.1908。",
           "entry_checks": [
             {
               "rule": "訊號只使用 T 日收盤資料",
@@ -87164,28 +87320,28 @@
             }
           ],
           "entry_snapshot": {
-            "close": 2130.0,
-            "ma10": 2219.0,
-            "ma20": 2209.75,
-            "ma60": 2350.75,
-            "r5_pct": -6.58,
-            "r20_pct": -6.78,
-            "r60_pct": -13.59,
-            "vol20_pct": 3.77,
-            "volume_ratio": 0.88,
-            "prior_60d_high": 2585.0,
-            "drawdown_60d_pct": -17.6
+            "close": 1660.0,
+            "ma10": 1591.24,
+            "ma20": 1498.58,
+            "ma60": 1707.94,
+            "r5_pct": 4.48,
+            "r20_pct": 5.4,
+            "r60_pct": -15.52,
+            "vol20_pct": 6.85,
+            "volume_ratio": 1.6,
+            "prior_60d_high": 2130.0,
+            "drawdown_60d_pct": -22.07
           },
           "discipline_pass": true
         },
         {
-          "symbol": "3034",
-          "signal_entry": "2026-12-08",
-          "entry": "2026-12-09",
-          "entry_price": 444.5,
-          "qty": 594,
-          "last_close": 439.0,
-          "entry_reason": "風險調整排名入選 #2：相對MA60 -12.80%、20日 -5.65%、波動 2.84%、60日回撤 -24.79%，分數 -0.3052。",
+          "symbol": "2615",
+          "signal_entry": "2026-12-09",
+          "entry": "2026-12-10",
+          "entry_price": 104.0,
+          "qty": 2559,
+          "last_close": 102.0,
+          "entry_reason": "風險調整排名入選 #2：相對MA60 -7.40%、20日 -7.21%、波動 3.47%、60日回撤 -17.60%，分數 -0.2508。",
           "entry_checks": [
             {
               "rule": "訊號只使用 T 日收盤資料",
@@ -87205,17 +87361,17 @@
             }
           ],
           "entry_snapshot": {
-            "close": 450.5,
-            "ma10": 447.15,
-            "ma20": 448.65,
-            "ma60": 516.64,
-            "r5_pct": 0.11,
-            "r20_pct": -5.65,
-            "r60_pct": -17.03,
-            "vol20_pct": 2.84,
-            "volume_ratio": 0.46,
-            "prior_60d_high": 599.0,
-            "drawdown_60d_pct": -24.79
+            "close": 103.0,
+            "ma10": 101.85,
+            "ma20": 102.61,
+            "ma60": 111.23,
+            "r5_pct": -1.9,
+            "r20_pct": -7.21,
+            "r60_pct": -6.79,
+            "vol20_pct": 3.47,
+            "volume_ratio": 0.48,
+            "prior_60d_high": 125.0,
+            "drawdown_60d_pct": -17.6
           },
           "discipline_pass": true
         }
@@ -126218,6 +126374,154 @@
             "drawdown_60d_pct": -18.46
           },
           "discipline_pass": true
+        },
+        {
+          "symbol": "2330",
+          "signal_entry": "2026-12-08",
+          "entry": "2026-12-09",
+          "signal_exit": "2026-12-09",
+          "exit": "2026-12-10",
+          "entry_price": 2110.0,
+          "exit_price": 2160.0,
+          "qty": 125,
+          "pnl": 4679.41,
+          "return_pct": 1.77,
+          "days": 1,
+          "entry_reason": "風險調整排名入選 #1：相對MA60 -9.39%、20日 -6.78%、波動 3.77%、60日回撤 -17.60%，分數 -0.2784。",
+          "entry_checks": [
+            {
+              "rule": "訊號只使用 T 日收盤資料",
+              "passed": true
+            },
+            {
+              "rule": "策略條件/分數有效",
+              "passed": true
+            },
+            {
+              "rule": "排名 #1 在可用名額 2 內",
+              "passed": true
+            },
+            {
+              "rule": "成交延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "entry_snapshot": {
+            "close": 2130.0,
+            "ma10": 2219.0,
+            "ma20": 2209.75,
+            "ma60": 2350.75,
+            "r5_pct": -6.58,
+            "r20_pct": -6.78,
+            "r60_pct": -13.59,
+            "vol20_pct": 3.77,
+            "volume_ratio": 0.88,
+            "prior_60d_high": 2585.0,
+            "drawdown_60d_pct": -17.6
+          },
+          "exit_reason": "趨勢失效：收盤 2120.00 < MA20 2196.00",
+          "exit_checks": [
+            {
+              "rule": "達到既定出場條件",
+              "passed": true
+            },
+            {
+              "rule": "出場訊號在 T 日收盤判定",
+              "passed": true
+            },
+            {
+              "rule": "實際賣出延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "exit_snapshot": {
+            "close": 2120.0,
+            "ma10": 2216.0,
+            "ma20": 2196.0,
+            "ma60": 2345.25,
+            "r5_pct": -8.23,
+            "r20_pct": -11.48,
+            "r60_pct": -13.47,
+            "vol20_pct": 3.58,
+            "volume_ratio": 0.6,
+            "prior_60d_high": 2585.0,
+            "drawdown_60d_pct": -17.99
+          },
+          "discipline_pass": true
+        },
+        {
+          "symbol": "3034",
+          "signal_entry": "2026-12-08",
+          "entry": "2026-12-09",
+          "signal_exit": "2026-12-09",
+          "exit": "2026-12-10",
+          "entry_price": 444.5,
+          "exit_price": 446.0,
+          "qty": 594,
+          "pnl": -657.54,
+          "return_pct": -0.25,
+          "days": 1,
+          "entry_reason": "風險調整排名入選 #2：相對MA60 -12.80%、20日 -5.65%、波動 2.84%、60日回撤 -24.79%，分數 -0.3052。",
+          "entry_checks": [
+            {
+              "rule": "訊號只使用 T 日收盤資料",
+              "passed": true
+            },
+            {
+              "rule": "策略條件/分數有效",
+              "passed": true
+            },
+            {
+              "rule": "排名 #2 在可用名額 2 內",
+              "passed": true
+            },
+            {
+              "rule": "成交延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "entry_snapshot": {
+            "close": 450.5,
+            "ma10": 447.15,
+            "ma20": 448.65,
+            "ma60": 516.64,
+            "r5_pct": 0.11,
+            "r20_pct": -5.65,
+            "r60_pct": -17.03,
+            "vol20_pct": 2.84,
+            "volume_ratio": 0.46,
+            "prior_60d_high": 599.0,
+            "drawdown_60d_pct": -24.79
+          },
+          "exit_reason": "趨勢失效：收盤 439.00 < MA20 446.55",
+          "exit_checks": [
+            {
+              "rule": "達到既定出場條件",
+              "passed": true
+            },
+            {
+              "rule": "出場訊號在 T 日收盤判定",
+              "passed": true
+            },
+            {
+              "rule": "實際賣出延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "exit_snapshot": {
+            "close": 439.0,
+            "ma10": 448.3,
+            "ma20": 446.55,
+            "ma60": 514.88,
+            "r5_pct": -3.41,
+            "r20_pct": -8.73,
+            "r60_pct": -19.45,
+            "vol20_pct": 2.87,
+            "volume_ratio": 0.37,
+            "prior_60d_high": 599.0,
+            "drawdown_60d_pct": -26.71
+          },
+          "discipline_pass": true
         }
       ],
       "equity_curve": [
@@ -126860,6 +127164,10 @@
         {
           "date": "2026-12-03",
           "equity": 1454347.0
+        },
+        {
+          "date": "2026-12-10",
+          "equity": 1354410.0
         }
       ]
     },
@@ -126880,15 +127188,15 @@
         "execution_rule": "只使用 T 日收盤前已知資料產生訊號，下一個可交易日開盤成交；最多同時持有 5 檔。"
       },
       "discipline_audit": "Every published trade must have a signal reason and must pass the robot discipline checks.",
-      "final_equity": 1249940.0,
-      "total_return": 24.99,
+      "final_equity": 1248333.0,
+      "total_return": 24.83,
       "win_rate": 39.31,
       "target_win_rate": null,
       "target_pass": null,
       "trades": 664,
-      "cagr": 7.01,
+      "cagr": 6.96,
       "max_drawdown": -56.8,
-      "sharpe": 0.38,
+      "sharpe": 0.37,
       "profit_factor": 1.06,
       "open_positions": [
         {
@@ -126897,7 +127205,7 @@
           "entry": "2026-12-01",
           "entry_price": 252.5,
           "qty": 1019,
-          "last_close": 263.0,
+          "last_close": 259.5,
           "entry_reason": "Quant排名入選 #2：60日 +6.93%、20日 -7.29%、波動 3.43%，分數 0.0109。",
           "entry_checks": [
             {
@@ -126938,7 +127246,7 @@
           "entry": "2026-12-03",
           "entry_price": 6475.0,
           "qty": 38,
-          "last_close": 6695.0,
+          "last_close": 6570.0,
           "entry_reason": "Quant排名入選 #1：60日 +10.00%、20日 -10.33%、波動 8.39%，分數 -0.0902。",
           "entry_checks": [
             {
@@ -126979,7 +127287,7 @@
           "entry": "2026-12-07",
           "entry_price": 4180.0,
           "qty": 57,
-          "last_close": 4050.0,
+          "last_close": 4160.0,
           "entry_reason": "Quant排名入選 #1：60日 +4.46%、20日 +49.12%、波動 7.67%，分數 0.5767。",
           "entry_checks": [
             {
@@ -127020,7 +127328,7 @@
           "entry": "2026-12-08",
           "entry_price": 1695.0,
           "qty": 146,
-          "last_close": 1645.0,
+          "last_close": 1665.0,
           "entry_reason": "Quant排名入選 #1：60日 -16.07%、20日 +6.06%、波動 6.16%，分數 -0.2460。",
           "entry_checks": [
             {
@@ -127061,7 +127369,7 @@
           "entry": "2026-12-09",
           "entry_price": 101.5,
           "qty": 2481,
-          "last_close": 103.0,
+          "last_close": 102.0,
           "entry_reason": "Quant排名入選 #1：60日 -11.64%、20日 -8.07%、波動 3.47%，分數 -0.3191。",
           "entry_checks": [
             {
@@ -176875,6 +177183,10 @@
         {
           "date": "2026-12-03",
           "equity": 1327194.0
+        },
+        {
+          "date": "2026-12-10",
+          "equity": 1248333.0
         }
       ]
     },
@@ -176895,13 +177207,13 @@
         "execution_rule": "只使用 T 日收盤前已知資料產生訊號，下一個可交易日開盤成交；最多同時持有 5 檔。"
       },
       "discipline_audit": "Every published trade must have a signal reason and must pass the robot discipline checks.",
-      "final_equity": 1152166.0,
-      "total_return": 15.22,
+      "final_equity": 1150616.0,
+      "total_return": 15.06,
       "win_rate": 39.27,
       "target_win_rate": null,
       "target_pass": null,
       "trades": 685,
-      "cagr": 4.39,
+      "cagr": 4.35,
       "max_drawdown": -59.09,
       "sharpe": 0.31,
       "profit_factor": 1.04,
@@ -176912,7 +177224,7 @@
           "entry": "2026-12-01",
           "entry_price": 252.5,
           "qty": 944,
-          "last_close": 263.0,
+          "last_close": 259.5,
           "entry_reason": "動能排名入選 #2：60日 +6.93%、20日 -7.29%、相對MA60 +2.36%，綜合分數 0.0668。",
           "entry_checks": [
             {
@@ -176953,7 +177265,7 @@
           "entry": "2026-12-03",
           "entry_price": 6475.0,
           "qty": 35,
-          "last_close": 6695.0,
+          "last_close": 6570.0,
           "entry_reason": "動能排名入選 #1：60日 +10.00%、20日 -10.33%、相對MA60 -9.96%，綜合分數 -0.0346。",
           "entry_checks": [
             {
@@ -176994,7 +177306,7 @@
           "entry": "2026-12-07",
           "entry_price": 4180.0,
           "qty": 52,
-          "last_close": 4050.0,
+          "last_close": 4160.0,
           "entry_reason": "動能排名入選 #1：60日 +4.46%、20日 +49.12%、相對MA60 +14.08%，綜合分數 0.9756。",
           "entry_checks": [
             {
@@ -177035,7 +177347,7 @@
           "entry": "2026-12-08",
           "entry_price": 1695.0,
           "qty": 135,
-          "last_close": 1645.0,
+          "last_close": 1665.0,
           "entry_reason": "動能排名入選 #1：60日 -16.07%、20日 +6.06%、相對MA60 -5.40%，綜合分數 -0.3165。",
           "entry_checks": [
             {
@@ -177076,7 +177388,7 @@
           "entry": "2026-12-09",
           "entry_price": 101.5,
           "qty": 2291,
-          "last_close": 103.0,
+          "last_close": 102.0,
           "entry_reason": "動能排名入選 #1：60日 -11.64%、20日 -8.07%、相對MA60 -7.95%，綜合分數 -0.4566。",
           "entry_checks": [
             {
@@ -228444,6 +228756,10 @@
         {
           "date": "2026-12-03",
           "equity": 1223379.0
+        },
+        {
+          "date": "2026-12-10",
+          "equity": 1150616.0
         }
       ]
     },
@@ -228464,16 +228780,16 @@
         "execution_rule": "只使用 T 日收盤前已知資料產生訊號，下一個可交易日開盤成交；最多同時持有 5 檔。"
       },
       "discipline_audit": "Every published trade must have a signal reason and must pass the robot discipline checks.",
-      "final_equity": 334633.0,
-      "total_return": -66.54,
-      "win_rate": 40.02,
+      "final_equity": 337253.0,
+      "total_return": -66.27,
+      "win_rate": 40.01,
       "target_win_rate": null,
       "target_pass": null,
-      "trades": 1869,
-      "cagr": -28.28,
+      "trades": 1872,
+      "cagr": -28.09,
       "max_drawdown": -74.01,
-      "sharpe": -0.71,
-      "profit_factor": 0.79,
+      "sharpe": -0.7,
+      "profit_factor": 0.8,
       "open_positions": [
         {
           "symbol": "5274",
@@ -228481,7 +228797,7 @@
           "entry": "2026-12-01",
           "entry_price": 11615.0,
           "qty": 5,
-          "last_close": 11435.0,
+          "last_close": 11915.0,
           "entry_reason": "反轉排名入選 #2：5日 +27.08%、20日 -32.42%、相對MA60 -31.98%，分數 0.1669。",
           "entry_checks": [
             {
@@ -228522,7 +228838,7 @@
           "entry": "2026-12-03",
           "entry_price": 256.0,
           "qty": 288,
-          "last_close": 263.0,
+          "last_close": 259.5,
           "entry_reason": "反轉排名入選 #1：5日 +1.39%、20日 -4.48%、相對MA60 +2.71%，分數 0.0966。",
           "entry_checks": [
             {
@@ -228558,13 +228874,13 @@
           "discipline_pass": true
         },
         {
-          "symbol": "2891",
-          "signal_entry": "2026-12-08",
-          "entry": "2026-12-09",
-          "entry_price": 61.4,
-          "qty": 1081,
-          "last_close": 60.4,
-          "entry_reason": "反轉排名入選 #1：5日 -8.86%、20日 -16.28%、相對MA60 -12.79%，分數 0.2361。",
+          "symbol": "2881",
+          "signal_entry": "2026-12-09",
+          "entry": "2026-12-10",
+          "entry_price": 123.0,
+          "qty": 545,
+          "last_close": 123.0,
+          "entry_reason": "反轉排名入選 #1：5日 -10.87%、20日 -22.88%、相對MA60 -18.11%，分數 0.3178。",
           "entry_checks": [
             {
               "rule": "訊號只使用 T 日收盤資料",
@@ -228584,28 +228900,28 @@
             }
           ],
           "entry_snapshot": {
-            "close": 61.7,
-            "ma10": 65.87,
-            "ma20": 69.5,
-            "ma60": 70.75,
-            "r5_pct": -8.86,
-            "r20_pct": -16.28,
-            "r60_pct": -7.36,
-            "vol20_pct": 3.99,
-            "volume_ratio": 0.61,
-            "prior_60d_high": 78.7,
-            "drawdown_60d_pct": -21.6
+            "close": 123.0,
+            "ma10": 133.85,
+            "ma20": 140.07,
+            "ma60": 150.2,
+            "r5_pct": -10.87,
+            "r20_pct": -22.88,
+            "r60_pct": -17.17,
+            "vol20_pct": 4.04,
+            "volume_ratio": 0.73,
+            "prior_60d_high": 162.0,
+            "drawdown_60d_pct": -24.07
           },
           "discipline_pass": true
         },
         {
-          "symbol": "2886",
-          "signal_entry": "2026-12-08",
-          "entry": "2026-12-09",
-          "entry_price": 45.1,
-          "qty": 1472,
-          "last_close": 45.5,
-          "entry_reason": "反轉排名入選 #2：5日 -8.73%、20日 -14.15%、相對MA60 -11.68%，分數 0.2078。",
+          "symbol": "3533",
+          "signal_entry": "2026-12-09",
+          "entry": "2026-12-10",
+          "entry_price": 1550.0,
+          "qty": 43,
+          "last_close": 1555.0,
+          "entry_reason": "反轉排名入選 #2：5日 -10.62%、20日 -16.76%、相對MA60 -11.59%，分數 0.2707。",
           "entry_checks": [
             {
               "rule": "訊號只使用 T 日收盤資料",
@@ -228625,28 +228941,28 @@
             }
           ],
           "entry_snapshot": {
-            "close": 45.5,
-            "ma10": 47.91,
-            "ma20": 50.76,
-            "ma60": 51.52,
-            "r5_pct": -8.73,
-            "r20_pct": -14.15,
-            "r60_pct": -9.54,
-            "vol20_pct": 3.87,
-            "volume_ratio": 0.43,
-            "prior_60d_high": 55.4,
-            "drawdown_60d_pct": -17.87
+            "close": 1515.0,
+            "ma10": 1601.0,
+            "ma20": 1611.25,
+            "ma60": 1713.67,
+            "r5_pct": -10.62,
+            "r20_pct": -16.76,
+            "r60_pct": -3.81,
+            "vol20_pct": 6.1,
+            "volume_ratio": 0.24,
+            "prior_60d_high": 1955.0,
+            "drawdown_60d_pct": -22.51
           },
           "discipline_pass": true
         },
         {
-          "symbol": "3008",
-          "signal_entry": "2026-12-08",
-          "entry": "2026-12-09",
-          "entry_price": 4150.0,
-          "qty": 16,
-          "last_close": 4290.0,
-          "entry_reason": "反轉排名入選 #3：5日 -11.04%、20日 -16.49%、相對MA60 -23.70%，分數 0.1851。",
+          "symbol": "2882",
+          "signal_entry": "2026-12-09",
+          "entry": "2026-12-10",
+          "entry_price": 94.7,
+          "qty": 708,
+          "last_close": 95.6,
+          "entry_reason": "反轉排名入選 #3：5日 -8.24%、20日 -17.17%、相對MA60 -14.28%，分數 0.2321。",
           "entry_checks": [
             {
               "rule": "訊號只使用 T 日收盤資料",
@@ -228666,17 +228982,17 @@
             }
           ],
           "entry_snapshot": {
-            "close": 4230.0,
-            "ma10": 4384.5,
-            "ma20": 4424.5,
-            "ma60": 5543.83,
-            "r5_pct": -11.04,
-            "r20_pct": -16.49,
-            "r60_pct": -38.43,
-            "vol20_pct": 6.62,
-            "volume_ratio": 0.61,
-            "prior_60d_high": 7325.0,
-            "drawdown_60d_pct": -42.25
+            "close": 93.6,
+            "ma10": 99.69,
+            "ma20": 102.74,
+            "ma60": 109.19,
+            "r5_pct": -8.24,
+            "r20_pct": -17.17,
+            "r60_pct": -15.29,
+            "vol20_pct": 3.73,
+            "volume_ratio": 0.57,
+            "prior_60d_high": 116.5,
+            "drawdown_60d_pct": -19.66
           },
           "discipline_pass": true
         }
@@ -366987,6 +367303,228 @@
             "drawdown_60d_pct": -18.2
           },
           "discipline_pass": true
+        },
+        {
+          "symbol": "2891",
+          "signal_entry": "2026-12-08",
+          "entry": "2026-12-09",
+          "signal_exit": "2026-12-09",
+          "exit": "2026-12-10",
+          "entry_price": 61.4,
+          "exit_price": 60.4,
+          "qty": 1081,
+          "pnl": -1464.5,
+          "return_pct": -2.2,
+          "days": 1,
+          "entry_reason": "反轉排名入選 #1：5日 -8.86%、20日 -16.28%、相對MA60 -12.79%，分數 0.2361。",
+          "entry_checks": [
+            {
+              "rule": "訊號只使用 T 日收盤資料",
+              "passed": true
+            },
+            {
+              "rule": "策略條件/分數有效",
+              "passed": true
+            },
+            {
+              "rule": "排名 #1 在可用名額 3 內",
+              "passed": true
+            },
+            {
+              "rule": "成交延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "entry_snapshot": {
+            "close": 61.7,
+            "ma10": 65.87,
+            "ma20": 69.5,
+            "ma60": 70.75,
+            "r5_pct": -8.86,
+            "r20_pct": -16.28,
+            "r60_pct": -7.36,
+            "vol20_pct": 3.99,
+            "volume_ratio": 0.61,
+            "prior_60d_high": 78.7,
+            "drawdown_60d_pct": -21.6
+          },
+          "exit_reason": "趨勢失效：收盤 60.40 < MA20 68.79",
+          "exit_checks": [
+            {
+              "rule": "達到既定出場條件",
+              "passed": true
+            },
+            {
+              "rule": "出場訊號在 T 日收盤判定",
+              "passed": true
+            },
+            {
+              "rule": "實際賣出延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "exit_snapshot": {
+            "close": 60.4,
+            "ma10": 65.32,
+            "ma20": 68.79,
+            "ma60": 70.63,
+            "r5_pct": -9.17,
+            "r20_pct": -19.14,
+            "r60_pct": -10.25,
+            "vol20_pct": 3.96,
+            "volume_ratio": 0.6,
+            "prior_60d_high": 78.7,
+            "drawdown_60d_pct": -23.25
+          },
+          "discipline_pass": true
+        },
+        {
+          "symbol": "2886",
+          "signal_entry": "2026-12-08",
+          "entry": "2026-12-09",
+          "signal_exit": "2026-12-09",
+          "exit": "2026-12-10",
+          "entry_price": 45.1,
+          "exit_price": 45.2,
+          "qty": 1472,
+          "pnl": -241.81,
+          "return_pct": -0.36,
+          "days": 1,
+          "entry_reason": "反轉排名入選 #2：5日 -8.73%、20日 -14.15%、相對MA60 -11.68%，分數 0.2078。",
+          "entry_checks": [
+            {
+              "rule": "訊號只使用 T 日收盤資料",
+              "passed": true
+            },
+            {
+              "rule": "策略條件/分數有效",
+              "passed": true
+            },
+            {
+              "rule": "排名 #2 在可用名額 3 內",
+              "passed": true
+            },
+            {
+              "rule": "成交延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "entry_snapshot": {
+            "close": 45.5,
+            "ma10": 47.91,
+            "ma20": 50.76,
+            "ma60": 51.52,
+            "r5_pct": -8.73,
+            "r20_pct": -14.15,
+            "r60_pct": -9.54,
+            "vol20_pct": 3.87,
+            "volume_ratio": 0.43,
+            "prior_60d_high": 55.4,
+            "drawdown_60d_pct": -17.87
+          },
+          "exit_reason": "趨勢失效：收盤 45.50 < MA20 50.32",
+          "exit_checks": [
+            {
+              "rule": "達到既定出場條件",
+              "passed": true
+            },
+            {
+              "rule": "出場訊號在 T 日收盤判定",
+              "passed": true
+            },
+            {
+              "rule": "實際賣出延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "exit_snapshot": {
+            "close": 45.5,
+            "ma10": 47.49,
+            "ma20": 50.32,
+            "ma60": 51.44,
+            "r5_pct": -7.14,
+            "r20_pct": -16.05,
+            "r60_pct": -8.82,
+            "vol20_pct": 3.81,
+            "volume_ratio": 0.38,
+            "prior_60d_high": 55.4,
+            "drawdown_60d_pct": -17.87
+          },
+          "discipline_pass": true
+        },
+        {
+          "symbol": "3008",
+          "signal_entry": "2026-12-08",
+          "entry": "2026-12-09",
+          "signal_exit": "2026-12-09",
+          "exit": "2026-12-10",
+          "entry_price": 4150.0,
+          "exit_price": 4415.0,
+          "qty": 16,
+          "pnl": 3832.8,
+          "return_pct": 5.76,
+          "days": 1,
+          "entry_reason": "反轉排名入選 #3：5日 -11.04%、20日 -16.49%、相對MA60 -23.70%，分數 0.1851。",
+          "entry_checks": [
+            {
+              "rule": "訊號只使用 T 日收盤資料",
+              "passed": true
+            },
+            {
+              "rule": "策略條件/分數有效",
+              "passed": true
+            },
+            {
+              "rule": "排名 #3 在可用名額 3 內",
+              "passed": true
+            },
+            {
+              "rule": "成交延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "entry_snapshot": {
+            "close": 4230.0,
+            "ma10": 4384.5,
+            "ma20": 4424.5,
+            "ma60": 5543.83,
+            "r5_pct": -11.04,
+            "r20_pct": -16.49,
+            "r60_pct": -38.43,
+            "vol20_pct": 6.62,
+            "volume_ratio": 0.61,
+            "prior_60d_high": 7325.0,
+            "drawdown_60d_pct": -42.25
+          },
+          "exit_reason": "趨勢失效：收盤 4290.00 < MA20 4372.75",
+          "exit_checks": [
+            {
+              "rule": "達到既定出場條件",
+              "passed": true
+            },
+            {
+              "rule": "出場訊號在 T 日收盤判定",
+              "passed": true
+            },
+            {
+              "rule": "實際賣出延後至 T+1 開盤",
+              "passed": true
+            }
+          ],
+          "exit_snapshot": {
+            "close": 4290.0,
+            "ma10": 4411.0,
+            "ma20": 4372.75,
+            "ma60": 5503.33,
+            "r5_pct": -2.61,
+            "r20_pct": -19.44,
+            "r60_pct": -36.16,
+            "vol20_pct": 6.5,
+            "volume_ratio": 0.51,
+            "prior_60d_high": 7325.0,
+            "drawdown_60d_pct": -41.43
+          },
+          "discipline_pass": true
         }
       ],
       "equity_curve": [
@@ -367629,6 +368167,10 @@
         {
           "date": "2026-12-03",
           "equity": 363115.0
+        },
+        {
+          "date": "2026-12-10",
+          "equity": 337253.0
         }
       ]
     }
